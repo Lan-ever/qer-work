@@ -1,0 +1,13 @@
+build*/
+build_mingw/
+CMakeLists.txt.user*
+*.user
+.vs/
+.qtc_clangd/
+data/
+logs/
+exports/
+backup/
+*.log
+*.o
+*.exe
